@@ -14,6 +14,7 @@
 
   <p>
     <a href="https://github.com/pigeon-studios-uk/pigeon-bucket-monitor/releases/latest"><strong>Download</strong></a> ·
+    <a href="https://pigeonstudios.co.uk/free/pigeon-bucket-monitor/">Website</a> ·
     <a href="#installation">Install</a> ·
     <a href="#commands">Commands</a> ·
     <a href="CHANGELOG.md">Changelog</a> ·
